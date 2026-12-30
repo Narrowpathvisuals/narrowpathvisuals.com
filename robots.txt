@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://narrowpathvisuals.com/sitemap.xml
